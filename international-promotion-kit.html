@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>恒度科技 - 国际推广执行包 | Hengdu Tech International Promotion Kit</title>
+<style>
+:root {
+  --primary: #1a73e8;
+  --success: #0d904f;
+  --warning: #e37400;
+  --bg: #f8f9fa;
+  --card: #ffffff;
+  --text: #202124;
+  --secondary: #5f6368;
+  --border: #dadce0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 20px; }
+.header { background: linear-gradient(135deg, #0d47a1, #1976d2); color: #fff; padding: 40px 30px; border-radius: 12px; margin-bottom: 24px; }
+.header h1 { font-size: 28px; margin-bottom: 8px; }
+.header p { opacity: 0.9; font-size: 15px; }
+.card { background: var(--card); border-radius: 10px; padding: 24px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); border: 1px solid var(--border); }
+.card h2 { font-size: 20px; margin-bottom: 12px; color: var(--primary); border-bottom: 2px solid var(--primary); padding-bottom: 8px; }
+.card h3 { font-size: 16px; margin: 16px 0 8px; color: #333; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; margin-left: 8px; }
+.badge-done { background: #e6f4ea; color: #137333; }
+.badge-todo { background: #fef7e0; color: #b06000; }
+.badge-info { background: #e8f0fe; color: #1967d2; }
+.copy-box { background: #f1f3f4; border: 1px solid #dadce0; border-radius: 6px; padding: 16px; margin: 10px 0; font-size: 14px; white-space: pre-wrap; word-break: break-word; position: relative; max-height: 400px; overflow-y: auto; }
+.copy-btn { position: sticky; top: 0; float: right; background: var(--primary); color: #fff; border: none; padding: 6px 16px; border-radius: 4px; cursor: pointer; font-size: 13px; }
+.url { color: var(--primary); font-family: monospace; word-break: break-all; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; font-size: 14px; }
+th { background: #f1f3f4; font-weight: 600; }
+tr:hover { background: #f8f9fa; }
+.check { color: var(--success); font-weight: bold; }
+.pending { color: var(--warning); font-weight: bold; }
+.step-num { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; background: var(--primary); color: #fff; border-radius: 50%; margin-right: 8px; font-size: 14px; font-weight: bold; flex-shrink: 0; }
+.tabs { display: flex; gap: 4px; margin-bottom: 16px; flex-wrap: wrap; }
+.tab { padding: 8px 16px; border: 1px solid var(--border); background: #fff; border-radius: 6px 6px 0 0; cursor: pointer; font-size: 14px; }
+.tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+.company-info { background: #e8f0fe; border-radius: 8px; padding: 16px; margin: 12px 0; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- HEADER -->
+<div class="header">
+  <h1>恒度科技 · 国际推广执行包</h1>
+  <p>Hengdu Tech International Promotion Kit · 所有平台注册链接 + 一键复制文案 + 操作指南</p>
+  <p style="margin-top:8px;font-size:13px;">网站：hendo-tech.com | 邮箱：lex.teng@hendo-tech.com | 电话：+86 158 0081 2660</p>
+</div>
+
+<!-- STATUS OVERVIEW -->
+<div class="card">
+  <h2>执行进度概览</h2>
+  <table>
+    <tr><th>推广渠道</th><th>状态</th><th>说明</th></tr>
+    <tr><td>百度站长平台</td><td class="check">已通过</td><td>已验证 + sitemap 已提交</td></tr>
+    <tr><td>Bing (IndexNow)</td><td class="check">已提交</td><td>8个页面已通过 IndexNow API 提交</td></tr>
+    <tr><td>Yandex (IndexNow)</td><td class="check">已提交</td><td>IndexNow API 返回成功</td></tr>
+    <tr><td>Pingomatic (20+搜索引擎)</td><td class="check">已Ping</td><td>通知 Google/Feedburner/Weblogs 等</td></tr>
+    <tr><td>Google Search Console</td><td class="pending">需手动</td><td>需 Google 账号注册（见下方指南）</td></tr>
+    <tr><td>LinkedIn 公司主页</td><td class="pending">需手动</td><td>需登录 LinkedIn 创建（见下方指南）</td></tr>
+    <tr><td>Facebook 商业主页</td><td class="pending">需手动</td><td>需 Facebook 账号（见下方指南）</td></tr>
+    <tr><td>Twitter/X 商业账号</td><td class="pending">需手动</td><td>需 Twitter/X 账号（见下方指南）</td></tr>
+    <tr><td>Instagram 商业账号</td><td class="pending">需手动</td><td>需 Instagram 账号（见下方指南）</td></tr>
+    <tr><td>Google Business Profile</td><td class="pending">需手动</td><td>Google 地图企业信息（见下方指南）</td></tr>
+    <tr><td>Alibaba.com</td><td class="pending">需手动</td><td>注册供应商账号（见下方指南）</td></tr>
+    <tr><td>Made-in-China.com</td><td class="pending">需手动</td><td>免费注册制造商账号（见下方指南）</td></tr>
+  </table>
+</div>
+
+<!-- COMPANY INFO (reusable for all platforms) -->
+<div class="card">
+  <h2>统一企业信息（所有平台请保持一致）</h2>
+  <div class="company-info">
+    <strong>公司名称（中文）：</strong>江苏恒度相变科技有限公司<br>
+    <strong>公司名称（英文）：</strong>Jiangsu Hengdu Phase Change Technology Co., Ltd.<br>
+    <strong>品牌/简称：</strong>Hengdu Tech / 恒度科技<br>
+    <strong>网址：</strong>https://hendo-tech.com<br>
+    <strong>邮箱：</strong>lex.teng@hendo-tech.com<br>
+    <strong>电话：</strong>+86 158 0081 2660<br>
+    <strong>地址：</strong>江苏省宿迁市<br>
+    <strong>行业：</strong>Building Materials / Aluminum Composite Panel Manufacturing<br>
+    <strong>核心产品：</strong>A2 Fire-Rated Non-Combustible Aluminum Composite Panel<br>
+    <strong>产能：</strong>A2颗粒8条线200吨/天 · A2芯卷1条线50吨/天<br>
+    <strong>认证：</strong>6项国际认证（EN13501-1 A2级、ASTM E84、GB 8624 A级等）<br>
+    <strong>核心技术：</strong>全球首创螺杆挤出A2芯材 · 零吸水 · 不燃
+  </div>
+</div>
+
+<!-- PLATFORM 1: GOOGLE SEARCH CONSOLE -->
+<div class="card">
+  <h2><span class="step-num">1</span> Google Search Console <span class="badge badge-todo">需手动注册</span></h2>
+  <p>全球最重要搜索引擎的管理后台，用于提交 sitemap、监控索引状态。</p>
+  
+  <h3>注册步骤</h3>
+  <ol>
+    <li>打开 <a href="https://search.google.com/search-console" target="_blank">search.google.com/search-console</a></li>
+    <li>用 Google 账号登录（没有则先注册 Google 账号）</li>
+    <li>选择「添加资源」，类型选「网域」，输入：<code>hendo-tech.com</code></li>
+    <li>按提示完成 DNS 验证（在阿里云 DNS 添加 TXT 记录）</li>
+    <li>验证通过后，进入「站点地图」→ 提交：<code>https://hendo-tech.com/sitemap.xml</code></li>
+  </ol>
+  
+  <h3>阿里云 DNS 验证记录（如果需要）</h3>
+  <div class="copy-box">
+记录类型：TXT
+主机记录：@
+记录值：（Google Search Console 会提供一串验证码，类似 google-site-verification=xxxxx）
+  </div>
+</div>
+
+<!-- PLATFORM 2: LINKEDIN -->
+<div class="card">
+  <h2><span class="step-num">2</span> LinkedIn 公司主页 <span class="badge badge-todo">需手动创建</span></h2>
+  <p>B2B 制造业最重要的社交平台，全球采购商搜索供应商的主要渠道。</p>
+  
+  <h3>注册步骤</h3>
+  <ol>
+    <li>打开 <a href="https://www.linkedin.com/company/setup" target="_blank">linkedin.com/company/setup</a></li>
+    <li>登录（使用邮箱 tenggua2@163.com）</li>
+    <li>输入公司名称、网站等信息（参见上方「统一企业信息」）</li>
+    <li>上传 Logo 和封面图（我已放在项目里）</li>
+    <li>完善公司描述和产品信息</li>
+  </ol>
+
+  <h3>公司描述文案（复制粘贴）</h3>
+  <div class="copy-box" id="linkedin-desc">
+Hengdu Tech is a pioneering manufacturer of A2 fire-rated non-combustible aluminum composite panels (ACP), based in Jiangsu, China. We are the global first to develop screw-extrusion A2 core material technology — delivering ZERO water absorption, true non-combustibility, and unmatched durability.
+
+Our Production Capacity:
+• A2 Granules: 8 production lines, 200 tons/day
+• A2 Core Coils: 1 production line, 50 tons/day
+
+International Certifications:
+• EN 13501-1 Class A2-s1,d0 (EU)
+• ASTM E84 Class A (USA)
+• GB 8624 Grade A (China)
+• Plus 3 additional international certifications
+
+Why Choose Hengdu A2 Panels?
+• True non-combustible — meets the strictest global fire safety standards
+• Zero water absorption — no delamination, no swelling
+• Lightweight & high strength — ideal for high-rise building cladding
+• 15+ year color warranty with PVDF coating
+
+We supply to facade contractors, building material distributors, and ACP manufacturers worldwide. Factory direct pricing with reliable, consistent quality.
+
+Visit us: https://hendo-tech.com
+Contact: lex.teng@hendo-tech.com | +86 158 0081 2660
+  </div>
+
+  <h3>第一条发布帖子</h3>
+  <div class="copy-box">
+Introducing Hengdu Tech — the world's first manufacturer of screw-extrusion A2 non-combustible aluminum composite panels.
+
+Zero water absorption. True A2 fire rating. 6 international certifications.
+
+We're now accepting international orders. Visit hendo-tech.com to learn more.
+
+#AluminumCompositePanel #FireSafety #BuildingMaterials #ACP #Construction #NonCombustible #A2Panel #FacadeEngineering
+  </div>
+</div>
+
+<!-- PLATFORM 3: FACEBOOK -->
+<div class="card">
+  <h2><span class="step-num">3</span> Facebook 商业主页 <span class="badge badge-todo">需手动创建</span></h2>
+  
+  <h3>注册步骤</h3>
+  <ol>
+    <li>打开 <a href="https://www.facebook.com/pages/create" target="_blank">facebook.com/pages/create</a></li>
+    <li>用 Facebook 账号登录</li>
+    <li>填写公司信息（参见上方「统一企业信息」）</li>
+    <li>类别选：Industrial Company / Building Materials</li>
+    <li>上传封面图（建议用工厂或产品照片）</li>
+  </ol>
+
+  <h3>第一条帖子文案</h3>
+  <div class="copy-box">
+Hengdu Tech — A2 Non-Combustible Aluminum Composite Panel Manufacturer
+
+Global first: Screw-extrusion A2 core technology
+Zero water absorption | True A2 fire rating | 6 international certifications
+
+Supplying facade contractors and distributors worldwide.
+Visit: hendo-tech.com
+  </div>
+</div>
+
+<!-- PLATFORM 4: TWITTER/X -->
+<div class="card">
+  <h2><span class="step-num">4</span> Twitter / X 商业账号 <span class="badge badge-todo">需手动创建</span></h2>
+  
+  <h3>注册步骤</h3>
+  <ol>
+    <li>打开 <a href="https://twitter.com/signup" target="_blank">twitter.com/signup</a></li>
+    <li>注册账号，用户名建议：@HengduTech 或 @Hengdu_ACP</li>
+    <li>完善简介：A2 Fire-Rated Non-Combustible ACP Manufacturer | China | Global Supply</li>
+    <li>添加网站链接：https://hendo-tech.com</li>
+  </ol>
+
+  <h3>首条推文</h3>
+  <div class="copy-box">
+Hengdu Tech — World's first screw-extrusion A2 non-combustible aluminum composite panel.
+
+Zero water absorption. True A2 fire rating. 6 intl certifications.
+
+Now taking international orders → hendo-tech.com
+
+#FireSafety #Construction #ACP #BuildingMaterials #NonCombustible
+  </div>
+</div>
+
+<!-- PLATFORM 5: INSTAGRAM -->
+<div class="card">
+  <h2><span class="step-num">5</span> Instagram 商业账号 <span class="badge badge-todo">需手动创建</span></h2>
+  <p>适合展示工厂照片、产品细节、制造过程等视觉内容。</p>
+  
+  <h3>注册步骤</h3>
+  <ol>
+    <li>下载 Instagram App 或用网页版注册</li>
+    <li>创建账号后切换为「专业账号」→ 选「企业」</li>
+    <li>类别选：Industrial Company</li>
+    <li>简介填写公司信息 + 网站链接</li>
+  </ol>
+
+  <h3>首条帖子文案</h3>
+  <div class="copy-box">
+A2 Non-Combustible Aluminum Composite Panel
+Zero Water Absorption | True Fire Rating | 6 Certifications
+
+Global supply from Jiangsu, China
+hendo-tech.com
+
+#AluminumCompositePanel #ACP #FireSafety
+#BuildingMaterials #FacadeDesign #Construction
+#NonCombustible #A2Panel #MadeInChina
+  </div>
+</div>
+
+<!-- PLATFORM 6: GOOGLE BUSINESS -->
+<div class="card">
+  <h2><span class="step-num">6</span> Google Business Profile <span class="badge badge-todo">需手动注册</span></h2>
+  <p>Google 地图上显示你的公司，用户在 Google 搜索时会看到企业信息卡片。</p>
+  
+  <h3>注册步骤</h3>
+  <ol>
+    <li>打开 <a href="https://business.google.com/create" target="_blank">business.google.com/create</a></li>
+    <li>用 Google 账号登录</li>
+    <li>搜索并选择你的公司（如果没有则创建）</li>
+    <li>填写完整信息（参考上方统一企业信息）</li>
+    <li>选择类别：Building Materials Supplier / Manufacturer</li>
+  </ol>
+</div>
+
+<!-- PLATFORM 7: B2B PLATFORMS -->
+<div class="card">
+  <h2><span class="step-num">7</span> 国际B2B平台注册 <span class="badge badge-todo">需手动</span></h2>
+  
+  <h3>A. Alibaba.com（阿里巴巴国际站）</h3>
+  <ol>
+    <li>打开 <a href="https://supplier.alibaba.com" target="_blank">supplier.alibaba.com</a></li>
+    <li>注册供应商账号（需提供营业执照等企业资质）</li>
+    <li>上传产品：A2 Fire-Rated Non-Combustible Aluminum Composite Panel</li>
+    <li>关键词：ACP, aluminum composite panel, fire rated panel, non combustible cladding, A2 panel</li>
+  </ol>
+
+  <h3>Alibaba 产品标题建议</h3>
+  <div class="copy-box">
+A2 Fire Rated Non-Combustible Aluminum Composite Panel | Zero Water Absorption | EN13501-1 Certified | PVDF Coating | Factory Direct
+  </div>
+
+  <h3>B. Made-in-China.com</h3>
+  <ol>
+    <li>打开 <a href="https://www.made-in-china.com" target="_blank">made-in-china.com</a></li>
+    <li>注册免费制造商账号</li>
+    <li>上传产品和公司信息</li>
+  </ol>
+
+  <h3>C. 其他推荐B2B平台</h3>
+  <table>
+    <tr><th>平台</th><th>网址</th><th>说明</th></tr>
+    <tr><td>TradeKey</td><td><a href="https://www.tradekey.com" target="_blank">tradekey.com</a></td><td>全球知名B2B，中东市场强</td></tr>
+    <tr><td>TradeWheel</td><td><a href="https://www.tradewheel.com" target="_blank">tradewheel.com</a></td><td>免费注册，增长快</td></tr>
+    <tr><td>DIYTrade</td><td><a href="https://www.diytrade.com" target="_blank">diytrade.com</a></td><td>中国产品目录</td></tr>
+    <tr><td>EC21</td><td><a href="https://www.ec21.com" target="_blank">ec21.com</a></td><td>韩国B2B，全球买家</td></tr>
+    <tr><td>ExportersIndia</td><td><a href="https://www.exportersindia.com" target="_blank">exportersindia.com</a></td><td>印度市场</td></tr>
+    <tr><td>ArchiExpo</td><td><a href="https://www.archiexpo.com" target="_blank">archiexpo.com</a></td><td>建筑/设计行业专属</td></tr>
+    <tr><td>Archello</td><td><a href="https://www.archello.com" target="_blank">archello.com</a></td><td>建筑材料产品展示</td></tr>
+  </table>
+</div>
+
+<!-- PLATFORM 8: BUSINESS DIRECTORIES -->
+<div class="card">
+  <h2><span class="step-num">8</span> 国际企业目录 <span class="badge badge-todo">需手动</span></h2>
+  <p>注册这些目录可以获得 SEO 外链，提升网站权重。</p>
+  
+  <table>
+    <tr><th>目录</th><th>网址</th><th>优先级</th></tr>
+    <tr><td>Yellow Pages</td><td><a href="https://www.yellowpages.com" target="_blank">yellowpages.com</a></td><td>高</td></tr>
+    <tr><td>Hotfrog</td><td><a href="https://www.hotfrog.com" target="_blank">hotfrog.com</a></td><td>高</td></tr>
+    <tr><td>Bing Places</td><td><a href="https://www.bingplaces.com" target="_blank">bingplaces.com</a></td><td>高</td></tr>
+    <tr><td>Yelp for Business</td><td><a href="https://biz.yelp.com" target="_blank">biz.yelp.com</a></td><td>中</td></tr>
+    <tr><td>BBB (北美)</td><td><a href="https://www.bbb.org" target="_blank">bbb.org</a></td><td>中</td></tr>
+    <tr><td>Foursquare</td><td><a href="https://foursquare.com/business" target="_blank">foursquare.com/business</a></td><td>低</td></tr>
+    <tr><td>Apple Maps</td><td><a href="https://mapsconnect.apple.com" target="_blank">mapsconnect.apple.com</a></td><td>中</td></tr>
+  </table>
+</div>
+
+<!-- ALREADY DONE SUMMARY -->
+<div class="card" style="background: #e6f4ea; border-color: #137333;">
+  <h2 style="color: #137333; border-color: #137333;">已经完成的操作（无需再动）</h2>
+  <table>
+    <tr><td>百度站长验证 + Sitemap提交</td><td class="check">已完成</td></tr>
+    <tr><td>Bing + Yandex (IndexNow API)</td><td class="check">已提交8个页面</td></tr>
+    <tr><td>Pingomatic (20+搜索引擎通知)</td><td class="check">已Ping</td></tr>
+    <tr><td>robots.txt 更新</td><td class="check">已更新上传</td></tr>
+    <tr><td>sitemap.xml 更新（使用 hendo-tech.com）</td><td class="check">已更新上传</td></tr>
+    <tr><td>百度验证文件上传</td><td class="check">已完成</td></tr>
+    <tr><td>7个关键词落地页</td><td class="check">已上线</td></tr>
+  </table>
+</div>
+
+<!-- RECOMMENDED ORDER -->
+<div class="card">
+  <h2>推荐执行顺序（按效率从高到低）</h2>
+  <ol>
+    <li><strong>Google Search Console</strong> — 最重要，直接影响 Google 搜索排名</li>
+    <li><strong>LinkedIn 公司主页</strong> — B2B 核心渠道，全球采购商入口</li>
+    <li><strong>Alibaba.com</strong> — 国际买家首选B2B平台</li>
+    <li><strong>Made-in-China.com</strong> — 免费注册，中国制造商专属</li>
+    <li><strong>Google Business Profile</strong> — 提升本地和全球搜索可见度</li>
+    <li><strong>Facebook 商业主页</strong> — 社交媒体覆盖</li>
+    <li><strong>Yellow Pages + Hotfrog</strong> — 企业目录外链，提升SEO</li>
+  </ol>
+</div>
+
+<!-- TROUBLESHOOTING -->
+<div class="card" style="background: #fef7e0; border-color: #e37400;">
+  <h2 style="color: #b06000; border-color: #e37400;">翻墙注册指南（因为你被墙了）</h2>
+  <p>注册以上所有国外平台都需要能访问 Google/Facebook/LinkedIn 等。建议：</p>
+  <ol>
+    <li>使用稳定的 VPN/代理服务连接国际网络</li>
+    <li>推荐使用 Chrome 浏览器的无痕模式（避免 Cookie 冲突）</li>
+    <li>注册 Google 账号时可能需要手机验证，使用 +86 号码即可</li>
+    <li>所有注册信息保持统一（见上方统一企业信息）</li>
+    <li>如果你有朋友在海外，可以让他们代注册</li>
+  </ol>
+</div>
+
+</div>
+
+<script>
+// Copy button functionality
+document.querySelectorAll('.copy-box').forEach(box => {
+  const btn = document.createElement('button');
+  btn.className = 'copy-btn';
+  btn.textContent = '复制';
+  btn.onclick = function() {
+    navigator.clipboard.writeText(box.textContent.trim()).then(() => {
+      btn.textContent = '已复制!';
+      setTimeout(() => btn.textContent = '复制', 2000);
+    });
+  };
+  box.parentNode.insertBefore(btn, box);
+});
+</script>
+</body>
+</html>
