@@ -60,3 +60,16 @@ Aluminum Composite Panel, ACP, A2 Fire Rated Panel, Non-Combustible Cladding, Me
 ---
 
 © 2026 Jiangsu Hengdu Phase Change Technology Co., Ltd. All Rights Reserved.
+
+---
+
+## 🔥 A2 Metal Composite Panel — Product Page
+
+Looking for a **zero water absorption A2 metal composite panel**? See our dedicated product page:
+
+👉 **[A2 Metal Composite Panel Manufacturer — Zero Water Absorption A2 ACP](https://hendo-tech.com/a2/)**
+
+- Fire rating **A2-s1,d0** (EN 13501-1 / GB 8624-2012), BS 476 Class 0 & 1, ASTM E84 Class 1, NFPA 285 PASS
+- World's first screw-extruded A2 core — near-zero water absorption
+- 5,000 sqm/day finished board capacity
+- Direct from Jiangsu Hendo — [contact sales](https://hendo-tech.com/a2/#contact)
