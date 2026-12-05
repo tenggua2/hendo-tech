@@ -73,3 +73,9 @@ Looking for a **zero water absorption A2 metal composite panel**? See our dedica
 - World's first screw-extruded A2 core — near-zero water absorption
 - 5,000 sqm/day finished board capacity
 - Direct from Jiangsu Hendo — [contact sales](https://hendo-tech.com/a2/#contact)
+
+## Open technical resources
+Full technical notes, immersion test guide and FAQ are published at:
+https://github.com/tenggua2/hendo-a2-technical
+- [Why A2 panels blister](https://github.com/tenggua2/hendo-a2-technical/blob/main/WHY_PANELS_BLISTER.md)
+- [Water absorption test guide](https://github.com/tenggua2/hendo-a2-technical/blob/main/TESTING_GUIDE.md)
